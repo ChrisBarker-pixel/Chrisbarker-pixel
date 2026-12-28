@@ -1,34 +1,20 @@
-## Hi there 👋
-# Christopher Barker
-### Distributed Systems Architect | Multi-Agent Frameworks & Cloud Infrastructure
-**Grass Valley / Nevada City, CA • Barker Digital Solutions**
+### Hi there 👋
+
+**Christopher Barker**  
+**Python Backend Engineer | Distributed Systems & Cloud Infrastructure**  
+Nevada City / Grass Valley, CA • Barker Digital Solutions
 
 ---
 
-### Architectural Specialization
-* **Autonomous Operating Engines:** Event-driven multi-agent coordination, asynchronous execution buses, and decoupled state lattices.
-* **Deterministic Economic Containment:** Hard budget sentinels, token burn bounding (strict 9.60% burn guards), and autonomous circuit breakers.
-* **Cloud & Distributed Mesh:** Python (3.11+), Google Cloud Platform (Firestore REST, Cloud Run, BigQuery), Docker container runtimes, and C#.
-* **Live Telemetry & Ingress:** Low-latency HTTP gateways (Port 8000), real-time document snapshot listeners, and reactive zero-dependency HUD consoles.
+#### Architectural Specialization
+- **Autonomous Agent Workflows:** Event-driven multi-agent orchestration, deterministic script freezing (*The Freezer*) to cut LLM cost/variance, and asynchronous task routing.
+- **Deterministic Economic Containment:** Hard budget sentinels, token-burn bounding, and autonomous circuit breakers.
+- **Cloud & Distributed Backend:** Python (3.11+), Flask, Google Cloud Platform (Cloud Run, Firestore, Cloud Scheduler, Pub/Sub, BigQuery), Firebase Hosting, Docker, and Stripe API (live Checkout + webhook signature verification).
+- **Live Telemetry & Ingress:** Production HTTPS gateways, real-time Firestore snapshot listeners, and zero-dependency web/PWA consoles.
 
----
-
-### Systems Leadership & Operations
-* **Barker Digital Solutions:** Principal architect developing autonomous multi-agent operational fabrics and enterprise browser automation pipelines.
-* **Star Wash Express:** Engineered operations telemetry, zero-runoff mobile dispatch, and automated client booking infrastructure.
-* **Sprout Wing Chun:** Certified Wing Chun Martial Arts Instructor applying physical centerline alignment principles to modular distributed software engineering.
-
-<!--
-**ChrisBarker-pixel/Chrisbarker-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Shipped Production Systems & Operations
+- **VectorDrop (`local-delivery-matrix`):** Full-stack local delivery and dispatch platform serving Nevada County, CA and Fort Wayne, IN. Built with Flask, Google Cloud Run, Firestore, Cloud Scheduler, and live Stripe Checkout + verified webhooks.
+- **Omni Officeverse / Zenith OS:** Unified spatial node whiteboard and multi-agent orchestration engine in Python, featuring automated pytest sanitization and deterministic workflow freezing.
+- **Lightning Notes:** Firebase-hosted PWA for Kanban task tracking, driver shift logging, and odometer/mileage synchronization with VectorDrop.
+- **Star Wash Express:** Mobile auto detailing operations platform with automated client booking, Stripe payment links, and zero-runoff workflows.
+- **Sprout Wing Chun:** Certified Wing Chun Martial Arts Instructor applying centerline alignment and structural efficiency principles to modular software engineering.
